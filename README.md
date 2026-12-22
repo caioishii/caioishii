@@ -1,4 +1,4 @@
-<img src="imagens/banner.svg" alt="Caio Miyaji Ishii" width="100%">
+# Caio Miyaji Ishii
 
 ## Sobre
 
@@ -15,7 +15,7 @@ Sou estudante de Ciência da Computação na UFSCar. Meus projetos são principa
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="imagens/linguagens-escuro.svg">
-  <img src="imagens/linguagens-claro.svg" alt="Linguagens: TypeScript 34%, Java 26%, Astro 23%, JavaScript 7%, Python 4%, Outras 6%" width="640">
+  <img src="imagens/linguagens-claro.svg" alt="Linguagens: TypeScript 34%, Java 26%, Astro 23%, JavaScript 7%, Python 4%, Outras 6%" width="420">
 </picture>
 
 ## Tecnologias
